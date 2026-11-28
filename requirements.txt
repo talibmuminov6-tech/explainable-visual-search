@@ -1,0 +1,16 @@
+torch
+torchvision
+transformers>=4.40
+pillow
+numpy
+pandas
+scipy
+matplotlib
+tabulate
+tqdm
+psutil
+onnx
+onnxruntime            # GPU bo'lsa: onnxruntime-gpu
+onnxconverter-common
+gradio>=4
+python-pptx
